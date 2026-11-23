@@ -1,338 +1,6 @@
 {
   "games": [
     {
-      "id": "ios_6790850757",
-      "title": "Globetile",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-08-23",
-      "genre": "Board",
-      "developer": "SANDRA FERNANDEZ SAMPEDRO",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/c3/15/3dc31507-ff0f-748d-426d-eaaeaa61856a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/c3/15/3dc31507-ff0f-748d-426d-eaaeaa61856a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/globetile/id6790850757?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "app.globetile.game",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=app.globetile.game"
-    },
-    {
-      "id": "ios_6802636908",
-      "title": "Bill Breaker: Hammer piggies",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-23",
-      "genre": "Arcade",
-      "developer": "IKRO GAMES",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/f8/91/7df891b7-52ad-09c1-2742-fba8f9734cc2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/f8/91/7df891b7-52ad-09c1-2742-fba8f9734cc2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/bill-breaker-hammer-piggies/id6802636908?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.ikroGames.Bill-Breaker",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6796810833",
-      "title": "strikr-app",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-23",
-      "genre": "Sports",
-      "developer": "sebastien caira",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/02/85/26028501-03bd-1077-1c1c-1b902b5b25fb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/02/85/26028501-03bd-1077-1c1c-1b902b5b25fb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/strikr-app/id6796810833?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.sebastiencaira.strikr",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6776364112",
-      "title": "GGz - Nouveaux Jeux & Deals",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-23",
-      "genre": "Games",
-      "developer": "Douglas Alves",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/24/51/0f245187-7a84-cec8-6f07-3b6981ff0960/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/24/51/0f245187-7a84-cec8-6f07-3b6981ff0960/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/ggz-nouveaux-jeux-deals/id6776364112?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/ggz-nouveaux-jeux-deals/id6776364112?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.heatstart.app",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6764057351",
-      "title": "PixÉclat: Tri de couleurs",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-08-23",
-      "genre": "Arcade",
-      "developer": "Playdayy",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/b8/11/7cb811a3-c6b8-6409-fea1-867811755ffa/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/b8/11/7cb811a3-c6b8-6409-fea1-867811755ffa/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/pix%C3%A9clat-tri-de-couleurs/id6764057351?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/pix%C3%A9clat-tri-de-couleurs/id6764057351?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.jewel.sort.color.pixel.puzzle.game",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.jewel.sort.color.pixel.puzzle.game"
-    },
-    {
-      "id": "ios_6768996622",
-      "title": "Fruit Merge Drop",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-08-24",
-      "genre": "Puzzle",
-      "developer": "Gimica GmbH",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/d6/a4/02d6a470-ac71-bcf1-174e-6dbabd98f55d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/d6/a4/02d6a470-ac71-bcf1-174e-6dbabd98f55d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/fruit-merge-drop/id6768996622?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/fruit-merge-drop/id6768996622?uo=4",
-      "price": "Free",
-      "rating": 4.6,
-      "bundleId": "com.gimica.fruitmergedrop",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.gimica.fruitmergedrop"
-    },
-    {
-      "id": "ios_6769869241",
-      "title": "Ultrapool: Pool Roguelite",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-24",
-      "genre": "Strategy",
-      "developer": "offbrand games",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/d5/6f/1ed56f9c-2275-08d4-c73f-dc6e2fb14efa/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/d5/6f/1ed56f9c-2275-08d4-c73f-dc6e2fb14efa/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/ultrapool-pool-roguelite/id6769869241?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/ultrapool-pool-roguelite/id6769869241?uo=4",
-      "price": "Free",
-      "rating": 4.3,
-      "bundleId": "com.offbrandgames.ultrapool",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6794368212",
-      "title": "Volleyball HERO",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-08-24",
-      "genre": "Sports",
-      "developer": "Szymon Kosakowski",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/a8/31/87a83101-f585-ce4b-09c8-ac1af57bad59/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/a8/31/87a83101-f585-ce4b-09c8-ac1af57bad59/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/volleyball-hero/id6794368212?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/volleyball-hero/id6794368212?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.kosuapps.volleyballhero",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.kosuapps.volleyballhero"
-    },
-    {
-      "id": "ios_6795540432",
-      "title": "Fight Star - Team Manager Idle",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-08-24",
-      "genre": "Action",
-      "developer": "Gryphon Games UG",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/e4/dc/c9e4dcaa-55dc-8a7e-33e7-76a53a0d4d17/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/e4/dc/c9e4dcaa-55dc-8a7e-33e7-76a53a0d4d17/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/fight-star-team-manager-idle/id6795540432?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/fight-star-team-manager-idle/id6795540432?uo=4",
-      "price": "Free",
-      "rating": 3,
-      "bundleId": "com.coolcatsgames.fightstaridle",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.coolcatsgames.fightstaridle"
-    },
-    {
-      "id": "ios_6768608908",
-      "title": "FlyAce : Jeu de Crash Pokerist",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-24",
-      "genre": "Arcade",
-      "developer": "WISE WAVE CORPORATION LIMITED",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/56/f7/d356f74f-b0d9-91cf-8238-7345d0bef946/AppIcon-com.iphonesoft3g.flyace-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/56/f7/d356f74f-b0d9-91cf-8238-7345d0bef946/AppIcon-com.iphonesoft3g.flyace-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/flyace-jeu-de-crash-pokerist/id6768608908?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/flyace-jeu-de-crash-pokerist/id6768608908?uo=4",
-      "price": "Free",
-      "rating": 4.3,
-      "bundleId": "com.iphonesoft3g.flyace",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6751916438",
-      "title": "American Farming 2",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-08-24",
-      "genre": "Simulation",
-      "developer": "SquadBuilt Inc",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/c2/64/c8c26470-d360-067c-f9e6-78e4fae38ae0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/c2/64/c8c26470-d360-067c-f9e6-78e4fae38ae0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/american-farming-2/id6751916438?uo=4",
-      "price": "Free",
-      "rating": 1,
-      "bundleId": "com.squadbuilt.af2",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.squadbuilt.af2"
-    },
-    {
-      "id": "ios_6787943356",
-      "title": "Tilescapes: Match & Relax",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-08-24",
-      "genre": "Strategy",
-      "developer": "FUNJOY TECHNOLOGY LIMITED",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/3a/ec/4e3aec70-bc68-6e1e-84bc-442f24739d70/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/3a/ec/4e3aec70-bc68-6e1e-84bc-442f24739d70/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/tilescapes-match-relax/id6787943356?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/tilescapes-match-relax/id6787943356?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.sparkwoods.tilescape",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.sparkwoods.tilescape"
-    },
-    {
-      "id": "ios_6755716815",
-      "title": "Fallen Souls: Idle RPG",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-24",
-      "genre": "Role Playing",
-      "developer": "Peraspera Game",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/fa/c9/dafac920-87e1-a17e-a0af-8c7c3732b568/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/fa/c9/dafac920-87e1-a17e-a0af-8c7c3732b568/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/fallen-souls-idle-rpg/id6755716815?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/fallen-souls-idle-rpg/id6755716815?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.jiwa.kelam.idle.rpg.id",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6802215402",
-      "title": "Smash Mart: Physics Game",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-24",
-      "genre": "Games",
-      "developer": "Red Rope Games",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/64/98/0e64981c-186e-6115-a647-04ffd8be0d93/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/64/98/0e64981c-186e-6115-a647-04ffd8be0d93/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/smash-mart-physics-game/id6802215402?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/smash-mart-physics-game/id6802215402?uo=4",
-      "price": "Free",
-      "rating": 4.9,
-      "bundleId": "com.redrope.smashmartgame",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6764020457",
-      "title": "CanevasPuzzle Chute",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-08-24",
-      "genre": "Puzzle",
-      "developer": "Playdayy",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/80/40/3a80405f-8f5c-6afb-42cc-ba62f4fae064/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/80/40/3a80405f-8f5c-6afb-42cc-ba62f4fae064/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/canevaspuzzle-chute/id6764020457?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/canevaspuzzle-chute/id6764020457?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.solitaire.jigsaw.art.story.card.puzzle.game",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.solitaire.jigsaw.art.story.card.puzzle.game"
-    },
-    {
-      "id": "ios_6800729296",
-      "title": "TrickQuiz – Culture Générale",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-24",
-      "genre": "Trivia",
-      "developer": "Daniel Szirtes",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d1/94/a9d19488-8804-e53f-3fa3-36e1d27a045a/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d1/94/a9d19488-8804-e53f-3fa3-36e1d27a045a/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/trickquiz-culture-g%C3%A9n%C3%A9rale/id6800729296?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/trickquiz-culture-g%C3%A9n%C3%A9rale/id6800729296?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.trickquiz.app",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
       "id": "ios_6761253603",
       "title": "Arrows & Cats: Rescue Puzzle",
       "platform": [
@@ -20751,7 +20419,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/ashes-and-roses/id6824863910?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/ashes-and-roses/id6824863910?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.ashesandroses.app",
       "status": "released",
       "source": "itunes",
@@ -20814,7 +20482,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/ticket-hero-idle-rpg/id6768860167?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/ticket-hero-idle-rpg/id6768860167?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 3,
       "bundleId": "com.billionairegames.ticketheroios",
       "status": "released",
       "source": "itunes",
@@ -20896,7 +20564,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/jiggy-drop/id6809804147?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/jiggy-drop/id6809804147?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.goodjobgames.jigsort",
       "status": "released",
       "source": "itunes",
@@ -22339,7 +22007,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/pure-crime-gangster-city-rp/id6642710674?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/pure-crime-gangster-city-rp/id6642710674?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 4.7,
       "bundleId": "com.miniclip.crime1",
       "status": "released",
       "source": "itunes",
@@ -22548,7 +22216,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/papier-volant/id6832545135?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/papier-volant/id6832545135?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.adamtlb.papiervolant",
       "status": "released",
       "source": "itunes",
@@ -22835,7 +22503,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/cruise-chefs-cooking-game/id6751276002?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/cruise-chefs-cooking-game/id6751276002?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.nordcurrent.cruisechefs",
       "status": "released",
       "source": "itunes",
@@ -22967,6 +22635,6 @@
       "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.playstack.dicevaders"
     }
   ],
-  "lastUpdated": "2026-11-20T16:41:36.394574Z",
-  "totalGames": 1103
+  "lastUpdated": "2026-11-22T15:54:49.609156Z",
+  "totalGames": 1087
 }
