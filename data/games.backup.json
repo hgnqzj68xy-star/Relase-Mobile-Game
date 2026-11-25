@@ -22577,7 +22577,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/clicker-diy-asmr-charm-master/id6831102344?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/clicker-diy-asmr-charm-master/id6831102344?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.clicker.diy.asmr.charm.master",
       "status": "released",
       "source": "itunes",
@@ -22824,7 +22824,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/eskapia/id6824034740?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/eskapia/id6824034740?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.eskapia.app",
       "status": "released",
       "source": "itunes",
@@ -23363,7 +23363,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/hockey-goat/id6818909711?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/hockey-goat/id6818909711?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.redfalcon.hockeygoat.ios",
       "status": "released",
       "source": "itunes",
@@ -23957,7 +23957,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/imposteur-entre-amis-fiafia/id6837314095?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/imposteur-entre-amis-fiafia/id6837314095?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "games.fiafia.impostore",
       "status": "released",
       "source": "itunes",
@@ -24413,7 +24413,7 @@
       "price": "Free",
       "rating": 2.4,
       "bundleId": "com.tbraun.SudokuLoadedTrial",
-      "status": "upcoming",
+      "status": "released",
       "source": "itunes",
       "country": "fr"
     },
@@ -24434,7 +24434,7 @@
       "price": "9.99€",
       "rating": null,
       "bundleId": "com.yotsubainteractive.escapethebabyalarm",
-      "status": "upcoming",
+      "status": "released",
       "source": "itunes",
       "country": "fr",
       "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.yotsubainteractive.escapethebabyalarm"
@@ -24502,6 +24502,6 @@
       "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.playstack.dicevaders"
     }
   ],
-  "lastUpdated": "2026-11-23T17:48:28.503989Z",
+  "lastUpdated": "2026-11-23T19:49:20.999919Z",
   "totalGames": 1176
 }
