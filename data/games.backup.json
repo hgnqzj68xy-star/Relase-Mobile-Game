@@ -1,242 +1,6 @@
 {
   "games": [
     {
-      "id": "ios_6759647780",
-      "title": "Block Wizard: Puzzle Quest",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-08-28",
-      "genre": "Puzzle",
-      "developer": "FUNJOY TECHNOLOGY LIMITED",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/de/ef/1bdeef4e-097d-84b6-b2a1-42c5e31f9486/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/de/ef/1bdeef4e-097d-84b6-b2a1-42c5e31f9486/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/block-wizard-puzzle-quest/id6759647780?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/block-wizard-puzzle-quest/id6759647780?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.block.blast.cube.puzzle",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.block.blast.cube.puzzle"
-    },
-    {
-      "id": "ios_6805475627",
-      "title": "La Question Mystère",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-28",
-      "genre": "Trivia",
-      "developer": "Jean Pisante",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/7e/61/167e6135-6563-e66b-6eda-f4d0ef85cdee/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/7e/61/167e6135-6563-e66b-6eda-f4d0ef85cdee/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/la-question-myst%C3%A8re/id6805475627?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "fr.questionmystere.app",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6791186858",
-      "title": "Abby l’Abeille: Tour du Monde",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-28",
-      "genre": "Family",
-      "developer": "GUGGETS",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/a5/46/88a546e8-261c-951c-7956-6ef60f384fb5/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/a5/46/88a546e8-261c-951c-7956-6ef60f384fb5/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/abby-labeille-tour-du-monde/id6791186858?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.guggets.abbythebee.app",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6797894034",
-      "title": "MangaCover : Undercover",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-28",
-      "genre": "Arcade",
-      "developer": "Lorenzo MATHIEU",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/5f/83/935f830a-9883-fb40-536e-ba33fa2a8920/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/5f/83/935f830a-9883-fb40-536e-ba33fa2a8920/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/mangacover-undercover/id6797894034?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.stenaxo.mangacover",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6798371299",
-      "title": "Want to Stop the Duel",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-08-28",
-      "genre": "Adventure",
-      "developer": "Shiro Miyahara",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/5f/4c/775f4c55-da70-b303-a6ab-e4a768460428/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/5f/4c/775f4c55-da70-b303-a6ab-e4a768460428/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/want-to-stop-the-duel/id6798371299?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.Harekore.Duel",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.Harekore.Duel"
-    },
-    {
-      "id": "ios_6802054265",
-      "title": "Ramy Gasy",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-28",
-      "genre": "Family",
-      "developer": "Guillaume TON",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/ff/bb/8dffbb38-e484-6dd5-cde3-6e8d17b1b330/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/ff/bb/8dffbb38-e484-6dd5-cde3-6e8d17b1b330/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/ramy-gasy/id6802054265?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.ramygasy.app",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6798616507",
-      "title": "Stacked - Poker Chip Tracker",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-28",
-      "genre": "Card",
-      "developer": "Dogu Simsek",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/56/14/d356146f-8459-9b54-509d-1cd620b2b5af/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/56/14/d356146f-8459-9b54-509d-1cd620b2b5af/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/stacked-poker-chip-tracker/id6798616507?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.duostack.chipcounter",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6799978150",
-      "title": "ArrowXis Brain Puzzle Escape",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-28",
-      "genre": "Sports",
-      "developer": "Knights IOS Inc",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/5f/d1/5e5fd1ec-48bd-282e-8e3e-64d248282130/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/5f/d1/5e5fd1ec-48bd-282e-8e3e-64d248282130/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/arrowxis-brain-puzzle-escape/id6799978150?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/arrowxis-brain-puzzle-escape/id6799978150?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "arrowxis.brain.puzzle.arrow.out.escape",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6804281103",
-      "title": "Onsen Stack",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-29",
-      "genre": "Arcade",
-      "developer": "SCM PUBLISHING",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/fa/db/99fadbd3-da2d-a065-c82b-7ed1a74dce24/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/fa/db/99fadbd3-da2d-a065-c82b-7ed1a74dce24/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/onsen-stack/id6804281103?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "fr.scm-publishing.onsenstack",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6798265754",
-      "title": "Monkey Bomb Defusal Squad Game",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-29",
-      "genre": "Puzzle",
-      "developer": "Signature Games",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/84/c5/ff84c56e-c5bc-71e4-c48f-1698d1ba546c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/84/c5/ff84c56e-c5bc-71e4-c48f-1698d1ba546c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/monkey-bomb-defusal-squad-game/id6798265754?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.sg.monkey.bomb.defusal.squad",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6802686919",
-      "title": "Cardtell: Party Card Game",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-08-29",
-      "genre": "Word",
-      "developer": "NIKITA DILEVSCHI",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/69/6a/ae696a51-bff6-a438-f9e3-331eee003b0f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/69/6a/ae696a51-bff6-a438-f9e3-331eee003b0f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/cardtell-party-card-game/id6802686919?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.cardtell.game",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6788131809",
-      "title": "Jamboree - Party Games",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-08-29",
-      "genre": "Card",
-      "developer": "Kimberly Guthrie",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/23/4f/6b234f8b-6bf7-a824-a190-73b572846d54/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/23/4f/6b234f8b-6bf7-a824-a190-73b572846d54/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/jamboree-party-games/id6788131809?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.smartdev.jamboree",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.smartdev.jamboree"
-    },
-    {
       "id": "ios_6798277916",
       "title": "Cross Run Go",
       "platform": [
@@ -22411,7 +22175,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/jigsaw-solitaire-story-pieces/id6806908955?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/jigsaw-solitaire-story-pieces/id6806908955?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "ios.jigsaw.solitaire.story.pieces",
       "status": "released",
       "source": "itunes",
@@ -23400,7 +23164,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/dead-mens-dice/id6836411613?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/dead-mens-dice/id6836411613?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.studio42.deadmensdice",
       "status": "released",
       "source": "itunes",
@@ -23835,7 +23599,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/everything-is-crab/id6786320627?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/everything-is-crab/id6786320627?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.SecretMode.EverythingIsCrab",
       "status": "released",
       "source": "itunes",
@@ -23876,14 +23640,14 @@
       "storeUrl": "https://apps.apple.com/fr/app/dicevaders/id6795440707?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/dicevaders/id6795440707?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.playstack.dicevaders",
-      "status": "upcoming",
+      "status": "released",
       "source": "itunes",
       "country": "fr",
       "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.playstack.dicevaders"
     }
   ],
-  "lastUpdated": "2026-11-25T18:25:12.933834Z",
-  "totalGames": 1146
+  "lastUpdated": "2026-11-27T17:50:22.524896Z",
+  "totalGames": 1134
 }
