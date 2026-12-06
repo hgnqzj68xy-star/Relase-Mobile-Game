@@ -1,214 +1,6 @@
 {
   "games": [
     {
-      "id": "ios_6803852400",
-      "title": "Oktan : Station-Service",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-05",
-      "genre": "Simulation",
-      "developer": "ATA ANIL TURGAY",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/ca/72/b9ca72b6-eb13-5fa4-b478-84789f4a2fcf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/ca/72/b9ca72b6-eb13-5fa4-b478-84789f4a2fcf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/oktan-station-service/id6803852400?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/oktan-station-service/id6803852400?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.aaturgay.Oktan",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6804281781",
-      "title": "Voice Meme",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-05",
-      "genre": "Card",
-      "developer": "Florian Grandpierre",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/f3/95/85f39562-923f-2e4e-6db5-65242f9a6d34/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/f3/95/85f39562-923f-2e4e-6db5-65242f9a6d34/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/voice-meme/id6804281781?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/voice-meme/id6804281781?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.voicememe",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6802466781",
-      "title": "SlideIt",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-05",
-      "genre": "Puzzle",
-      "developer": "Maxence GONTRAN",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/6b/ae/6f6bae05-e7de-3e71-11dc-8f7571040585/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/6b/ae/6f6bae05-e7de-3e71-11dc-8f7571040585/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/slideit/id6802466781?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/slideit/id6802466781?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.mxagames.slideit",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.mxagames.slideit"
-    },
-    {
-      "id": "ios_6771389669",
-      "title": "Explorun",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-05",
-      "genre": "Sports",
-      "developer": "Lucas Rioual",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/9a/e7/499ae7fb-78c1-21c8-31de-b863e1dbd55c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/9a/e7/499ae7fb-78c1-21c8-31de-b863e1dbd55c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/explorun/id6771389669?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/explorun/id6771389669?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "app.explorun.mobile",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=app.explorun.mobile"
-    },
-    {
-      "id": "ios_6775961516",
-      "title": "Sim voleur de : Jeux de police",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-05",
-      "genre": "Adventure",
-      "developer": "Umama Umama",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/2a/f3/4f2af319-d284-2467-43e2-1cff4d1e8b72/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/2a/f3/4f2af319-d284-2467-43e2-1cff4d1e8b72/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/sim-voleur-de-jeux-de-police/id6775961516?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/sim-voleur-de-jeux-de-police/id6775961516?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.umama.theif.crime.midnight.simulator",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6785537035",
-      "title": "Inspecteur Chérie",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-05",
-      "genre": "Puzzle",
-      "developer": "LUC DIDIER LOUIS* DELSALLE",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/91/d1/fe91d167-9aff-7e29-2f5a-232cd1d7b72f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/91/d1/fe91d167-9aff-7e29-2f5a-232cd1d7b72f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/inspecteur-ch%C3%A9rie/id6785537035?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/inspecteur-ch%C3%A9rie/id6785537035?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.inspecteurcherie.carnet",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6790103652",
-      "title": "Blocky Block Worlds",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-05",
-      "genre": "Puzzle",
-      "developer": "Lootheads LTD",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/49/5d/d3495d34-c6c5-06dd-24ce-8eb2575b068e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/49/5d/d3495d34-c6c5-06dd-24ce-8eb2575b068e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/blocky-block-worlds/id6790103652?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/blocky-block-worlds/id6790103652?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.lootheads.blockyblockworlds",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.lootheads.blockyblockworlds"
-    },
-    {
-      "id": "ios_6801788548",
-      "title": "Famondo: jeu de cartes famille",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-05",
-      "genre": "Family",
-      "developer": "Franck Petretto",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/57/73/915773be-fc17-1e10-0fa7-6c05e6a2a04c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/57/73/915773be-fc17-1e10-0fa7-6c05e6a2a04c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/famondo-jeu-de-cartes-famille/id6801788548?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/famondo-jeu-de-cartes-famille/id6801788548?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.famondo.famondo",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.famondo.famondo"
-    },
-    {
-      "id": "ios_6794834408",
-      "title": "Yam's Scoreboard",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-05",
-      "genre": "Board",
-      "developer": "Vincent Potier",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/a2/12/0ba212f6-6e04-00a7-6261-4cbc2ade0a52/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/a2/12/0ba212f6-6e04-00a7-6261-4cbc2ade0a52/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/yams-scoreboard/id6794834408?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/yams-scoreboard/id6794834408?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.vincent.yamsscoreboard",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6806531783",
-      "title": "Boomkey: Démineurs en Co-op",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-05",
-      "genre": "Arcade",
-      "developer": "ABDULKADIR GULLUOGLU",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/c0/10/6cc010c4-581b-c045-e8ab-28abc1b66e95/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/c0/10/6cc010c4-581b-c045-e8ab-28abc1b66e95/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/boomkey-d%C3%A9mineurs-en-co-op/id6806531783?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/boomkey-d%C3%A9mineurs-en-co-op/id6806531783?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.kgsoftware.boomkey",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
       "id": "ios_6807150586",
       "title": "Komplo",
       "platform": [
@@ -22211,7 +22003,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/mwana-mboka-1/id6836465565?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/mwana-mboka-1/id6836465565?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 4,
       "bundleId": "org.nvgames.mwakamboka1",
       "status": "released",
       "source": "itunes",
@@ -22233,7 +22025,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/jigsaw-album-card-puzzles/id6811046624?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/jigsaw-album-card-puzzles/id6811046624?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 4,
       "bundleId": "jigsaw.album.match.games.free",
       "status": "released",
       "source": "itunes",
@@ -22501,7 +22293,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/scary-hot-dogs-jeu-dhorreur/id6827537638?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/scary-hot-dogs-jeu-dhorreur/id6827537638?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.manerai.scaryhotdog",
       "status": "released",
       "source": "itunes",
@@ -22840,7 +22632,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/family-style-second-serving/id6471904321?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/family-style-second-serving/id6471904321?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 4,
       "bundleId": "com.coopkitchenllc.familystyle2",
       "status": "released",
       "source": "itunes",
@@ -23529,6 +23321,6 @@
       "storeUrlAndroid": "https://play.google.com/store/apps/details?id=cc.liftinnovations.apocalypse"
     }
   ],
-  "lastUpdated": "2026-12-03T09:48:32.032431Z",
-  "totalGames": 1128
+  "lastUpdated": "2026-12-04T16:38:37.734109Z",
+  "totalGames": 1118
 }
