@@ -1,340 +1,6 @@
 {
   "games": [
     {
-      "id": "ios_6754063550",
-      "title": "Lucky Pirates - Ahoy",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Arcade",
-      "developer": "JunYoung Park",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/f9/af/e5f9af82-ec43-4dbe-1844-995582f7e5f2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/f9/af/e5f9af82-ec43-4dbe-1844-995582f7e5f2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/lucky-pirates-ahoy/id6754063550?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/lucky-pirates-ahoy/id6754063550?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.STUCKPIXEL.NOC",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.STUCKPIXEL.NOC"
-    },
-    {
-      "id": "ios_6790351494",
-      "title": "Blade & Shield Girl : Idle RPG",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Role Playing",
-      "developer": "studiocodedragon",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/48/02/5c4802b9-c5f3-0a77-013b-9497233c609b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/48/02/5c4802b9-c5f3-0a77-013b-9497233c609b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/blade-shield-girl-idle-rpg/id6790351494?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/blade-shield-girl-idle-rpg/id6790351494?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.studiocodedragon.projectssglobal",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.studiocodedragon.projectssglobal"
-    },
-    {
-      "id": "ios_6810750447",
-      "title": "Mimic Party Game - Meme Party",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Music",
-      "developer": "Prosperize",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/3a/b6/803ab6a7-d1b7-73b0-0603-e0b961001e6e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/3a/b6/803ab6a7-d1b7-73b0-0603-e0b961001e6e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/mimic-party-game-meme-party/id6810750447?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/mimic-party-game-meme-party/id6810750447?uo=4",
-      "price": "Free",
-      "rating": 4.2,
-      "bundleId": "com.memepartygame.app",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6753214029",
-      "title": "bet365 Poker - Jouer au Poker",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Card",
-      "developer": "Hillside Technology Limited",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/9b/ef/b59bef18-aba5-3b4b-cc39-e7d7165708ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/9b/ef/b59bef18-aba5-3b4b-cc39-e7d7165708ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/bet365-poker-jouer-au-poker/id6753214029?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/bet365-poker-jouer-au-poker/id6753214029?uo=4",
-      "price": "Free",
-      "rating": 4.2,
-      "bundleId": "com.bet365.bet365PokerAppFrance",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6797319338",
-      "title": "Secrets of Salem: Curse",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Adventure",
-      "developer": "DO GAMES LIMITED",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/15/31/0b1531fe-b8a4-621c-1e26-9fb984e5dba8/IconFreemium-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/15/31/0b1531fe-b8a4-621c-1e26-9fb984e5dba8/IconFreemium-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/secrets-of-salem-curse/id6797319338?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/secrets-of-salem-curse/id6797319338?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.dominigames.ss3.ios.freemium",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6807040441",
-      "title": "ColorLookFu",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Family",
-      "developer": "Babirkha Kakhramonov",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/1d/5a/471d5ad4-df78-8434-f8b1-27083e9d0fd1/AppIcon-1x_U007ephone-0-1-0-85-220-0.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/1d/5a/471d5ad4-df78-8434-f8b1-27083e9d0fd1/AppIcon-1x_U007ephone-0-1-0-85-220-0.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/colorlookfu/id6807040441?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/colorlookfu/id6807040441?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.ColorLookFu.ios",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6807102878",
-      "title": "Coffee Press",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Strategy",
-      "developer": "Studio 42",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/f3/22/74f32209-b660-c1db-fa4b-3fb7fb35987a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/f3/22/74f32209-b660-c1db-fa4b-3fb7fb35987a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/coffee-press/id6807102878?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/coffee-press/id6807102878?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.studio42.coffeepress",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.studio42.coffeepress"
-    },
-    {
-      "id": "ios_6809165714",
-      "title": "Destiny Foot: Eleven",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Sports",
-      "developer": "Matys Bouziane",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/99/18/3f991853-a699-246c-32d0-17abdd604284/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/99/18/3f991853-a699-246c-32d0-17abdd604284/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/destiny-foot-eleven/id6809165714?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/destiny-foot-eleven/id6809165714?uo=4",
-      "price": "Free",
-      "rating": 4.7,
-      "bundleId": "com.matysbouziane.destinyfoot",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6809728788",
-      "title": "Sort out: Car Jam puzzle",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Puzzle",
-      "developer": "Cloud Dweller LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/a5/40/5ea54029-fd09-edd0-0818-13fa0c19c637/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/a5/40/5ea54029-fd09-edd0-0818-13fa0c19c637/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/sort-out-car-jam-puzzle/id6809728788?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/sort-out-car-jam-puzzle/id6809728788?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.cd.carsortescape",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.cd.carsortescape"
-    },
-    {
-      "id": "ios_6809271466",
-      "title": "CR.2 Dice odyssey",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Puzzle",
-      "developer": "Epic Homeschool Network, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/be/72/5bbe722d-2af0-1ab4-0af9-0a81bdefb48c/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/be/72/5bbe722d-2af0-1ab4-0af9-0a81bdefb48c/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/cr-2-dice-odyssey/id6809271466?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/cr-2-dice-odyssey/id6809271466?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.carlynicolecounihan.diceodyssey",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6799412145",
-      "title": "Griddy: Futbol Quiz & Oyun",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Trivia",
-      "developer": "caner gunes",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/48/c1/0048c1a2-485b-55de-6db4-a20ed3e38b57/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/48/c1/0048c1a2-485b-55de-6db4-a20ed3e38b57/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/griddy-futbol-quiz-oyun/id6799412145?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/griddy-futbol-quiz-oyun/id6799412145?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.griddy.football",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.griddy.football"
-    },
-    {
-      "id": "ios_6796249758",
-      "title": "The Shinobi Era: Sage",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Strategy",
-      "developer": "AURORA WATER GAME",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/8c/72/378c72a2-a16a-72e6-23c0-2fef56b271cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/8c/72/378c72a2-a16a-72e6-23c0-2fef56b271cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/the-shinobi-era-sage/id6796249758?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/the-shinobi-era-sage/id6796249758?uo=4",
-      "price": "Free",
-      "rating": 4,
-      "bundleId": "com.akatsuki.eradn",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6807055449",
-      "title": "Latch Blocks",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Puzzle",
-      "developer": "Joyce Lynch",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/73/a8/a973a8cf-c554-fe75-10eb-beeabf3aaed4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/73/a8/a973a8cf-c554-fe75-10eb-beeabf3aaed4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/latch-blocks/id6807055449?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/latch-blocks/id6807055449?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.lavalatchblocks.rfzksb",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6768474205",
-      "title": "Microsoft Jewel",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Arcade",
-      "developer": "Microsoft Corporation",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/63/ee/5163ee6b-22ec-f47f-94ee-e8a52f719d9d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/63/ee/5163ee6b-22ec-f47f-94ee-e8a52f719d9d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/microsoft-jewel/id6768474205?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/microsoft-jewel/id6768474205?uo=4",
-      "price": "Free",
-      "rating": 3.3,
-      "bundleId": "com.microsoft.jewel",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.microsoft.jewel"
-    },
-    {
-      "id": "ios_6810219724",
-      "title": "Animover",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Simulation",
-      "developer": "Muhammad Afzaal",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/a2/39/e8a23994-fa6c-612e-8e55-e29d6fd3e14c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/a2/39/e8a23994-fa6c-612e-8e55-e29d6fd3e14c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/animover/id6810219724?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/animover/id6810219724?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.animal.glam.games",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6808095300",
-      "title": "Bungee Beat",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-14",
-      "genre": "Games",
-      "developer": "FourM, K.K.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/52/27/a452277c-86a4-03fb-fb99-ba982d1d0ddc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/52/27/a452277c-86a4-03fb-fb99-ba982d1d0ddc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/bungee-beat/id6808095300?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/bungee-beat/id6808095300?uo=4",
-      "price": "Free",
-      "rating": 4.3,
-      "bundleId": "jp.fourm.bungeebeat",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=jp.fourm.bungeebeat"
-    },
-    {
       "id": "ios_6768982299",
       "title": "Trash Goblin",
       "platform": [
@@ -21623,7 +21289,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/the-backgammon-society/id6791632793?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/the-backgammon-society/id6791632793?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.thebackgammonsociety.app",
       "status": "released",
       "source": "itunes",
@@ -23208,7 +22874,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/company-transport-manager/id6773101631?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/company-transport-manager/id6773101631?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.companytransportmanager.app",
       "status": "released",
       "source": "itunes",
@@ -23249,7 +22915,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/loup-garou-malenuit/id6840463480?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/loup-garou-malenuit/id6840463480?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 1,
       "bundleId": "app.productivitytools.malenuit",
       "status": "released",
       "source": "itunes",
@@ -23407,6 +23073,6 @@
       "country": "fr"
     }
   ],
-  "lastUpdated": "2026-12-12T01:08:48.774456Z",
-  "totalGames": 1122
+  "lastUpdated": "2026-12-13T23:28:58.582285Z",
+  "totalGames": 1106
 }
