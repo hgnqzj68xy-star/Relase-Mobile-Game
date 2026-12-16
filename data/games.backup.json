@@ -23008,7 +23008,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/eternal-shinobi-shadow-saga/id6804969759?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/eternal-shinobi-shadow-saga/id6804969759?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.sagedw.shadow",
       "status": "released",
       "source": "itunes",
@@ -23431,7 +23431,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/rummy-500-offline-card-games/id6845430751?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/rummy-500-offline-card-games/id6845430751?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.gamovation.rummy500",
       "status": "released",
       "source": "itunes",
@@ -23619,7 +23619,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/dynoracer-racing-car-tuning/id6837690327?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/dynoracer-racing-car-tuning/id6837690327?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.dynoracer.game",
       "status": "released",
       "source": "itunes",
@@ -23749,6 +23749,6 @@
       "country": "fr"
     }
   ],
-  "lastUpdated": "2026-12-15T01:08:30.660505Z",
+  "lastUpdated": "2026-12-15T04:27:24.225947Z",
   "totalGames": 1138
 }
