@@ -25347,10 +25347,10 @@
       "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/3a/c3/553ac33a-c19a-a237-1f3c-5df319efbbec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
       "storeUrl": "https://apps.apple.com/fr/app/restory-chill-repair-shop/id6831212598?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/restory-chill-repair-shop/id6831212598?uo=4",
-      "price": "8.99€",
+      "price": "9.99€",
       "rating": null,
       "bundleId": "com.tinybuild.restory.ios",
-      "status": "upcoming",
+      "status": "released",
       "source": "itunes",
       "country": "fr"
     },
@@ -25371,12 +25371,12 @@
       "price": "Free",
       "rating": null,
       "bundleId": "com.passionrepublicgames.gigabashmobile",
-      "status": "upcoming",
+      "status": "released",
       "source": "itunes",
       "country": "fr",
       "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.passionrepublicgames.gigabashmobile"
     }
   ],
-  "lastUpdated": "2026-12-21T14:44:51.310668Z",
+  "lastUpdated": "2026-12-21T17:34:16.026151Z",
   "totalGames": 1215
 }
