@@ -1,212 +1,6 @@
 {
   "games": [
     {
-      "id": "ios_6812812335",
-      "title": "Stakko : Puzzle de Blocs",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-27",
-      "genre": "Puzzle",
-      "developer": "alexandre kaczor",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/b8/89/15b889b1-6957-9aa8-2ed2-01ba50ccf036/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/b8/89/15b889b1-6957-9aa8-2ed2-01ba50ccf036/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/stakko-puzzle-de-blocs/id6812812335?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/stakko-puzzle-de-blocs/id6812812335?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "fr.kconsulting.stakko",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6786200231",
-      "title": "Corto: Jeu de Géographie",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-27",
-      "genre": "Trivia",
-      "developer": "Xander van Baarsen",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/b5/73/3fb57363-d38f-8327-1bd8-34cf00c8b0a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/b5/73/3fb57363-d38f-8327-1bd8-34cf00c8b0a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/corto-jeu-de-g%C3%A9ographie/id6786200231?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/corto-jeu-de-g%C3%A9ographie/id6786200231?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.corto.app",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6816159743",
-      "title": "Spear Legend : RPG idle",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-27",
-      "genre": "Role Playing",
-      "developer": "Hyoungjin Kim",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/9b/de/d39bde85-5351-2a5d-bb7e-1b6c91b2cab5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/9b/de/d39bde85-5351-2a5d-bb7e-1b6c91b2cab5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/spear-legend-rpg-idle/id6816159743?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/spear-legend-rpg-idle/id6816159743?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.kimhj.spearlegend",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.kimhj.spearlegend"
-    },
-    {
-      "id": "ios_6815901923",
-      "title": "Apartman: Bina Yöneticisi",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-27",
-      "genre": "Strategy",
-      "developer": "Cem Gngor",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/7c/5d/757c5dad-ef71-f6e6-cd1a-260a974179a6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/7c/5d/757c5dad-ef71-f6e6-cd1a-260a974179a6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/apartman-bina-y%C3%B6neticisi/id6815901923?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/apartman-bina-y%C3%B6neticisi/id6815901923?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "app.apartman.game",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6812347013",
-      "title": "EasyCube",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-27",
-      "genre": "Puzzle",
-      "developer": "Romain SERVIERES",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/fd/7c/56fd7c4f-52f1-e803-48d0-517cd7777090/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/fd/7c/56fd7c4f-52f1-e803-48d0-517cd7777090/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/easycube/id6812347013?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/easycube/id6812347013?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.rse.EasyCube",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6812301987",
-      "title": "Water Color Sort Craze",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-27",
-      "genre": "Games",
-      "developer": "Patrick Johnson",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/d3/c8/1ed3c804-b56a-cce9-1c26-73eb07a70121/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/d3/c8/1ed3c804-b56a-cce9-1c26-73eb07a70121/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/water-color-sort-craze/id6812301987?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/water-color-sort-craze/id6812301987?uo=4",
-      "price": "Free",
-      "rating": 1,
-      "bundleId": "com.puzzle.engines.water.crafts",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6814764131",
-      "title": "Simulateur de Moteur 3D",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-28",
-      "genre": "Simulation",
-      "developer": "Groundcode",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/30/85/7b308591-a882-d853-775b-86bb3141682d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/30/85/7b308591-a882-d853-775b-86bb3141682d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/simulateur-de-moteur-3d/id6814764131?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/simulateur-de-moteur-3d/id6814764131?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "io.groundcode.enginesimulator",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6790548385",
-      "title": "Objets Cachés : Broken Vow",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-09-28",
-      "genre": "Puzzle",
-      "developer": "DO GAMES LIMITED",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/48/81/ac48814e-998b-2352-ed99-edee91f333aa/IconPrem-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/48/81/ac48814e-998b-2352-ed99-edee91f333aa/IconPrem-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/objets-cach%C3%A9s-broken-vow/id6790548385?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/objets-cach%C3%A9s-broken-vow/id6790548385?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.dominigames.me3.ios.freemium",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6812500088",
-      "title": "Tiny Tractor: Farming Sim",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-28",
-      "genre": "Arcade",
-      "developer": "Samuli Pessi",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/c7/2a/2bc72a2c-a4d3-f496-d281-d595d004b89d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/c7/2a/2bc72a2c-a4d3-f496-d281-d595d004b89d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/tiny-tractor-farming-sim/id6812500088?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/tiny-tractor-farming-sim/id6812500088?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.heelmint.farming",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.heelmint.farming"
-    },
-    {
-      "id": "ios_6811035662",
-      "title": "Papayoo",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-09-28",
-      "genre": "Card",
-      "developer": "Cedric PROCQUEZ",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/6c/95/f46c95e5-f95a-3fca-8dce-3eb07e654bdb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/6c/95/f46c95e5-f95a-3fca-8dce-3eb07e654bdb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/papayoo/id6811035662?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/papayoo/id6811035662?uo=4",
-      "price": "Free",
-      "rating": 4.7,
-      "bundleId": "com.chocky.papayoo",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.chocky.papayoo"
-    },
-    {
       "id": "ios_6748815540",
       "title": "Drop Duchy",
       "platform": [
@@ -23025,7 +22819,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/bowling-games-idle-tycoon/id6844481112?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/bowling-games-idle-tycoon/id6844481112?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.coolcatsgames.idlebowling",
       "status": "released",
       "source": "itunes",
@@ -24035,7 +23829,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/hockey-shock/id6844505985?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/hockey-shock/id6844505985?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "fr.hockeyshock.jeu",
       "status": "released",
       "source": "itunes",
@@ -24366,7 +24160,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/palma-mots-crois%C3%A9s/id6849105643?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/palma-mots-crois%C3%A9s/id6849105643?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.palma.wordgame",
       "status": "released",
       "source": "itunes",
@@ -24447,7 +24241,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/gigabash-mobile/id6755032915?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/gigabash-mobile/id6755032915?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.passionrepublicgames.gigabashmobile",
       "status": "released",
       "source": "itunes",
@@ -24455,6 +24249,6 @@
       "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.passionrepublicgames.gigabashmobile"
     }
   ],
-  "lastUpdated": "2026-12-25T15:28:08.307128Z",
-  "totalGames": 1171
+  "lastUpdated": "2026-12-27T15:02:51.874577Z",
+  "totalGames": 1161
 }
