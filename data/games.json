@@ -1,254 +1,6 @@
 {
   "games": [
     {
-      "id": "ios_6810424771",
-      "title": "Duo Complice",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-10-02",
-      "genre": "Board",
-      "developer": "Thierry Sueur",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/bb/f6/87bbf6ab-d912-6ec5-0f57-bb74e80b6da5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/bb/f6/87bbf6ab-d912-6ec5-0f57-bb74e80b6da5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/duo-complice/id6810424771?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/duo-complice/id6810424771?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "fr.taslaref.duocomplice",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6775736929",
-      "title": "Jeux Nettoyage -Jeux de Maison",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-10-02",
-      "genre": "Arcade",
-      "developer": "Sabahat Tallat",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/ce/f1/62cef13a-046f-1b14-a926-15117c044257/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/ce/f1/62cef13a-046f-1b14-a926-15117c044257/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/jeux-nettoyage-jeux-de-maison/id6775736929?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/jeux-nettoyage-jeux-de-maison/id6775736929?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "com.connect.fix.the.room",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.connect.fix.the.room"
-    },
-    {
-      "id": "ios_6816626143",
-      "title": "Splashell",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-10-02",
-      "genre": "Arcade",
-      "developer": "David LE DU-BARTOLOMEU",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/f1/a8/62f1a8fe-76d5-4a51-ded3-ec3cfdc395d6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/f1/a8/62f1a8fe-76d5-4a51-ded3-ec3cfdc395d6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/splashell/id6816626143?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/splashell/id6816626143?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.avyqa.splashell",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.avyqa.splashell"
-    },
-    {
-      "id": "ios_6817066988",
-      "title": "Lumins : Terre nouvelle",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-10-02",
-      "genre": "Simulation",
-      "developer": "SOCLE GROUPE",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/4c/fd/584cfd89-e47b-9bc1-473e-38a993037ebc/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/4c/fd/584cfd89-e47b-9bc1-473e-38a993037ebc/AppIcon-1x_U007ephone-0-1-85-220-0.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/lumins-terre-nouvelle/id6817066988?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/lumins-terre-nouvelle/id6817066988?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "fr.soclegroupe.lumins",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6816433375",
-      "title": "Cacaboom",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-10-02",
-      "genre": "Puzzle",
-      "developer": "Gregory Messer",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/9d/be/409dbe84-1033-49aa-2478-c73959cc5994/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/9d/be/409dbe84-1033-49aa-2478-c73959cc5994/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/cacaboom/id6816433375?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/cacaboom/id6816433375?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.gregorymesser.cacaboom",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6807388608",
-      "title": "Mon Mini Poulailler",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-10-02",
-      "genre": "Strategy",
-      "developer": "DIMITRI DAVID",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/fc/c6/b4fcc6c2-0254-4f08-0193-a1f294241c6b/AppIconMini-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/fc/c6/b4fcc6c2-0254-4f08-0193-a1f294241c6b/AppIconMini-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/mon-mini-poulailler/id6807388608?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/mon-mini-poulailler/id6807388608?uo=4",
-      "price": "Free",
-      "rating": 4.4,
-      "bundleId": "com.monpetitpoulailler.monminipoulailler",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6808657554",
-      "title": "Songspot: Guess the song!",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-10-02",
-      "genre": "Music",
-      "developer": "Fintan Keenan",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/ea/dd/62eadd84-8b7f-d9e2-2a9f-4c94e6dd20e7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/ea/dd/62eadd84-8b7f-d9e2-2a9f-4c94e6dd20e7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/songspot-guess-the-song/id6808657554?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/songspot-guess-the-song/id6808657554?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "app.songspot",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6816143700",
-      "title": "Rimrise: Carrière de Basket",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-10-02",
-      "genre": "Sports",
-      "developer": "YT Lab",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/84/f1/af84f14d-51c3-a4a8-222a-dc7ef0c342ee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/84/f1/af84f14d-51c3-a4a8-222a-dc7ef0c342ee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/rimrise-carri%C3%A8re-de-basket/id6816143700?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/rimrise-carri%C3%A8re-de-basket/id6816143700?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "site.ytlab.basketballCareer",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6811883706",
-      "title": "Pleine Bull",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-10-02",
-      "genre": "Games",
-      "developer": "Pleine Bull",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/e1/ab/53e1ab73-e1e0-29eb-f984-774c6e73c6d6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/e1/ab/53e1ab73-e1e0-29eb-f984-774c6e73c6d6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/pleine-bull/id6811883706?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/pleine-bull/id6811883706?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "fr.pleinebull.darts",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=fr.pleinebull.darts"
-    },
-    {
-      "id": "ios_6817455521",
-      "title": "Bulle Express",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-10-02",
-      "genre": "Arcade",
-      "developer": "Achiraffi Mouhamad",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/b3/e8/a9b3e84d-5f7f-b688-a3a3-9efd61cfd880/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/b3/e8/a9b3e84d-5f7f-b688-a3a3-9efd61cfd880/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/bulle-express/id6817455521?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/bulle-express/id6817455521?uo=4",
-      "price": "Free",
-      "rating": null,
-      "bundleId": "studio.olympus.bulleexpress",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
-      "id": "ios_6787655286",
-      "title": "Dungeon Blade : RPG idle",
-      "platform": [
-        "ios",
-        "android"
-      ],
-      "releaseDate": "2026-10-02",
-      "genre": "Role Playing",
-      "developer": "Rapidfire Games",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/44/76/d744768e-91be-68a9-14f2-a57bb801593d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/44/76/d744768e-91be-68a9-14f2-a57bb801593d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/dungeon-blade-rpg-idle/id6787655286?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/dungeon-blade-rpg-idle/id6787655286?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.dungeon.blade",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr",
-      "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.dungeon.blade"
-    },
-    {
-      "id": "ios_6813089496",
-      "title": "Bubbles Drop Sort",
-      "platform": [
-        "ios"
-      ],
-      "releaseDate": "2026-10-03",
-      "genre": "Puzzle",
-      "developer": "Lahana Games",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/0f/ef/5f0fef01-fd34-5a85-a39c-bf5f5b9ac33a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "headerImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/0f/ef/5f0fef01-fd34-5a85-a39c-bf5f5b9ac33a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
-      "storeUrl": "https://apps.apple.com/fr/app/bubbles-drop-sort/id6813089496?uo=4",
-      "storeUrlIos": "https://apps.apple.com/fr/app/bubbles-drop-sort/id6813089496?uo=4",
-      "price": "Free",
-      "rating": 5,
-      "bundleId": "com.bubble.match.jam",
-      "status": "released",
-      "source": "itunes",
-      "country": "fr"
-    },
-    {
       "id": "ios_6817470371",
       "title": "Simulation Moteur",
       "platform": [
@@ -24029,7 +23781,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/nose-blackhead-removal-game/id6849055818?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/nose-blackhead-removal-game/id6849055818?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 4,
       "bundleId": "com.noseblackheadremoval.game",
       "status": "released",
       "source": "itunes",
@@ -24447,7 +24199,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/block-puzzle-torture/id6850232142?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/block-puzzle-torture/id6850232142?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.jlgamesdev.blockpuzzletorture",
       "status": "released",
       "source": "itunes",
@@ -24634,7 +24386,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/million-lemons-stand-limonade/id6850410668?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/million-lemons-stand-limonade/id6850410668?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 1,
       "bundleId": "com.hakanyilmaz94.millionlemons",
       "status": "released",
       "source": "itunes",
@@ -24982,7 +24734,7 @@
       "storeUrl": "https://apps.apple.com/fr/app/yatra-kathmandu/id6851872679?uo=4",
       "storeUrlIos": "https://apps.apple.com/fr/app/yatra-kathmandu/id6851872679?uo=4",
       "price": "Free",
-      "rating": null,
+      "rating": 5,
       "bundleId": "com.teachroster.yatra",
       "status": "released",
       "source": "itunes",
@@ -25235,6 +24987,6 @@
       "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.mobirix.extfmmr"
     }
   ],
-  "lastUpdated": "2026-12-30T15:51:44.799684Z",
-  "totalGames": 1209
+  "lastUpdated": "2027-01-01T16:20:49.426501Z",
+  "totalGames": 1197
 }
